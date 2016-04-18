@@ -2,7 +2,7 @@ Welcome to the UbiOrb wiki!
 
 Are you unsatisfied with the way news are being told in the big newspapers? Do you think the editorial lines of the traditional media has been subject to the will of big corporate groups or even, sometimes mostly, of the government itself?
 
-Over the recent years, we have already seem powerful changes in our society fuelled by the mobilisation of ordinary people on social medias. Governments and corporations have become more than never exposed and afraid of the dissemination of information that might be harmful for their interests and positions. Arguably, social medias are indispensable tools for people's mobilisation, but we believe we can go further.  
+Over the recent years, we have already seem powerful changes in our society fuelled by the mobilisation of ordinary people on social medias. Governments and corporations have become more than ever exposed and afraid of the dissemination of information that might be harmful for their interests and positions. Arguably, social medias are indispensable tools for people's mobilisation, but we believe we can go further.  
 
 **What is**
 
